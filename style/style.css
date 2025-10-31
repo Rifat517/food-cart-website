@@ -140,3 +140,62 @@ margin-bottom: 32px;
     background: rgba(82, 195, 3, 0.15);
 }
 
+
+#social-page{
+height: 671px;
+    background-image:linear-gradient(0deg, rgba(9.197244644165039, 8.92899227142334, 8.92899227142334, 1),rgba(16, 16, 16, 0) 100%), 
+    url(../assets/social-bg.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#social-page .social-container{
+    /* Frame 19 */
+width: 1320px;
+height: 326px;
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: flex-start;
+align-items: center;
+gap: 48;
+
+
+}
+
+#social-page .social-container .social{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#social-page .social-container .social .head2{
+    
+        width: 550px;
+        height: 89px;
+        color: rgba(16, 16, 16, 1);
+
+        font-family: work sans;
+        font-size: 32px;
+        font-weight: 700;
+        line-height: 41px;
+        letter-spacing: 0%;
+        text-align: center;
+}
+#social-page .social-container .social .des2{
+   
+    width: 556px;
+    height: 28px;
+    color: rgba(16, 16, 16, 1);
+
+    font-family: Work Sans;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    opacity: 0.6;
+
+}
